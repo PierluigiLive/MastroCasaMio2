@@ -1,0 +1,108 @@
+:root {
+    --brand-primary: #1B3952;
+    --brand-primary-light: #3F5B79;
+    --accent-orange: #E45F1C;
+    --accent-orange-light: #FDBF6B;
+    --primary-black: #121212;
+    --primary-black-light: #1E1E1E;
+    --white: #FFFFFF;
+    --gray-400: #9AA6B2;
+}
+
+body {
+    /* Gradiente radiale per un look premium */
+    background: radial-gradient(circle at center, var(--brand-primary) 0%, var(--primary-black) 100%);
+    color: var(--white);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.error-container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Card con effetto Glassmorphism */
+.error-card {
+    background: rgba(30, 30, 30, 0.7);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 4rem 3rem;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    max-width: 550px;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Animazione del Database con "pulsazione" arancione */
+.db-icon-wrapper {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 2rem;
+}
+
+.db-icon {
+    font-size: 4rem;
+    color: var(--accent-orange);
+    filter: drop-shadow(0 0 15px rgba(228, 95, 28, 0.4));
+}
+
+.error-title {
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 1rem;
+    color: var(--white);
+}
+
+.error-text {
+    color: var(--gray-400);
+    line-height: 1.6;
+    margin-bottom: 2.5rem;
+}
+
+/* Bottoni Custom */
+.btn-primary-custom {
+    background: linear-gradient(135deg, var(--accent-orange) 0%, #C94E12 100%);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(228, 95, 28, 0.3);
+}
+
+.btn-primary-custom:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(228, 95, 28, 0.4);
+    color: white;
+}
+
+.btn-outline-custom {
+    border: 2px solid var(--brand-primary-light);
+    color: var(--brand-primary-light);
+    padding: 10px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-custom:hover {
+    background: var(--brand-primary-light);
+    color: white;
+}
+
+/* Semplice animazione di entrata */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}

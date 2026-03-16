@@ -1,0 +1,143 @@
+@charset "UTF-8";
+*{
+	box-sizing: border-box;
+	margin:0;
+	padding:0;
+	font-family:"Inter", sans-serif;
+}
+
+body{
+	background-color: var(--section-bg-light);
+	color: var(--gray-900);
+}
+
+/* LAYOUT DASHBOARD*/
+.dashboard{
+	display:flex;
+	min-height:100vh;
+}
+
+/*SIDEBAR*/
+.sidebar{
+	width:260px;
+	background:var(--brand-primary);
+	color:var(--white);
+	padding:30px 20px;
+}
+
+.sidebar-title{
+	font-size: 20px;
+	font-weight:700;
+	margin-bottom:25px;
+}
+
+/* MENU*/
+.menu{
+	list-style:none;
+}
+
+.menu li{
+	padding: 12px 14px;
+	border-radius: var(--border-radius);
+	cursor: pointer;
+	transition: background var(--transition-speed);
+	margin-bottom:6px;
+}
+
+.menu li:hover{
+	background: rgba(255,255,255,0.08);
+}
+
+.menu li.active{
+	background: var(--accent-orange);
+	color: var(--white);
+}
+
+/* CONTENUTO PRINCIPALE */
+.content{
+	flex:1;
+	padding:35px 45px;
+}
+
+/* TABS */
+.tabs{
+	display: flex;
+	gap: 30px;
+	margin-bottom:25px;
+	font-weight:600;
+}
+
+.tab{
+	color:var(--gray-700);
+	cursor:pointer;
+	padding-bottom:6px;	
+}
+
+.tab.active{
+	color:var(--brand-primary);
+	border-bottom: 3px solid var(--accent-orange);
+}
+
+/* SEARCH BAR*/
+.search-bar{
+	display:flex;
+	gap:10px;
+	margin-bottom:40px;
+}
+
+.search-bar select,
+.search-bar input{
+	padding: 10px 14px;
+	border-radius:var(--border-radius);
+	border:1px solid var(--gray-200);
+	background:var(--white);
+}
+
+.search-bar input{
+	flex:1;
+}
+
+.search-btn{
+	background:var(--buttom-primary-bg);
+	color:var(--white);
+	border:none;
+	border-radius:var(--border-radius);
+	padding:10px 16px;
+	cursor:pointer;
+	transition:background var(--transition-speed);
+}
+
+.search-btn:hover{
+	background: var(--button-primary-hover);
+}
+
+/*CARD TASK*/
+.task-card{
+	background:var(--card-bg);
+	border-radius:var(--border-radius);
+	box-shadow:var(--box-shadow-soft);
+	padding:20px;
+	margin-bottom:20px;
+}
+
+.task-title{
+	font-weight:600;
+	margin-bottom:6px;
+}
+
+.task-meta{
+	font-size:14px;
+	color:var(--gray-700);
+}
+
+/* EMPTY STATE*/
+.empty-tasks{
+	text-align:center;
+	margin-top:120px;
+	color:var(--gray-400);
+}
+
+.empty-icon{
+	font-size:48px;
+	margin-bottom:10px;
+}

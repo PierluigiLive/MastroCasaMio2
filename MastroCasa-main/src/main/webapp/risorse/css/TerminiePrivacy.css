@@ -1,0 +1,120 @@
+        :root {
+            --brand-primary: #1B3952;
+            --brand-primary-light: #3F5B79;
+            --accent-orange: #E45F1C;
+            --accent-orange-light: #FDBF6B;
+            --accent-teal: #40869F;
+            --white: #FFFFFF;
+            --gray-100: #F5F7F9;
+            --gray-200: #E6ECF1;
+            --gray-900: #1A202C;
+            --sidebar-width: 300px;
+            --header-height: 80px;
+        }
+        
+           h4 {
+            color: var(--brand-primary);
+            font-size: 1.6rem;
+            border-left: 6px solid var(--accent-orange);
+            padding-left: 20px;
+            margin-bottom: 25px;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Inter', -apple-system, system-ui, sans-serif;
+            background-color: var(--gray-100);
+            color: #333;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .main-container {
+            display: flex;
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+            align-items: flex-start;
+        }
+
+        .sidebar {
+            width: var(--sidebar-width);
+            position: sticky;
+            top: calc(var(--header-height) + 30px);
+            height: fit-content;
+            background: var(--white);
+            margin: 30px 0 30px 20px;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid var(--gray-200);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+
+        .sidebar h4 {
+            color: var(--brand-primary);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--accent-orange);
+            padding-bottom: 8px;
+        }
+
+        .sidebar ul { list-style: none; padding: 0; margin: 0; }
+        .sidebar li { margin-bottom: 12px; }
+        .sidebar a {
+            text-decoration: none;
+            color: var(--brand-primary-light);
+            font-size: 0.9rem;
+            display: block;
+            transition: all 0.3s ease;
+        }
+
+        .sidebar a:hover {
+            color: var(--accent-orange);
+            padding-left: 8px;
+        }
+
+        .content-area {
+            flex: 1;
+            padding: 30px;
+        }
+
+        .legal-card {
+            background: var(--white);
+            padding: 60px;
+            border-radius: 15px;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.04);
+            border: 1px solid var(--gray-200);
+        }
+
+        h1 { color: var(--brand-primary); font-size: 2.8rem; margin-top: 0; margin-bottom: 10px; }
+        .meta-info { color: var(--accent-teal); font-weight: 600; margin-bottom: 50px; display: block; }
+
+        section {
+            margin-bottom: 60px;
+            padding-top: 20px;
+        }
+
+        h2 {
+            color: var(--brand-primary);
+            font-size: 1.6rem;
+            border-left: 6px solid var(--accent-orange);
+            padding-left: 20px;
+            margin-bottom: 25px;
+        }
+
+        p { line-height: 1.8; color: #4a5568; margin-bottom: 25px; text-align: justify; font-size: 1.05rem; }
+
+        .highlight-box {
+            background: #FFF9F5;
+            border: 1px solid var(--accent-orange-light);
+            padding: 30px;
+            border-radius: 10px;
+            margin: 40px 0;
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-thumb { background: var(--brand-primary-light); border-radius: 10px; }

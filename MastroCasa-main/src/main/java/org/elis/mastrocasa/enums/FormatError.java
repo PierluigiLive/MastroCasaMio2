@@ -1,0 +1,13 @@
+package org.elis.mastrocasa.enums;
+
+public enum FormatError {
+
+		EMAIL_NON_VALIDA,
+		PASSWORD_NON_VALIDA,
+		TELEFONO_NON_VALIDO,
+		CODICE_FISCALE_NON_VALIDO,
+		DATA_NASCITA_NON_VALIDA,
+		UTENTE_MINORENNE
+}
+
+

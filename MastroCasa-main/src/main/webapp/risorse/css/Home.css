@@ -1,0 +1,217 @@
+@charset "UTF-8";
+
+body {
+	background: var(--gray-100);
+	font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+	color: var(--gray-900);
+}
+
+section {
+	margin-top: 60px;
+}
+
+/*HERO*/
+
+.hero-section{
+  background:
+  linear-gradient(rgba(27,57,82,0.82), rgba(27,57,82,0.82)),
+  url("https://images.unsplash.com/photo-1581291417004-6e7398463c68?auto=format&fit=crop&w=1500&q=80");
+
+  background-size: cover;
+  background-position: center;
+
+  padding: 70px 0 80px 0; 
+  color: white;
+  text-align: center;
+}
+
+.hero-section h1{
+  font-size: 29px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-section p{
+  font-size: 15px;
+  opacity: 0.85;
+  margin-bottom: 25px;
+}
+
+.search-box-container{
+  max-width: 520px; 
+  margin: auto;
+}
+
+.custom-search-group{
+  display: flex;
+  background: white;
+  border-radius: 40px;
+  padding: 4px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.custom-search-group input{
+  flex-grow: 1;
+  border: none;
+  outline: none;
+  padding: 8px 14px;
+  border-radius: 40px;
+  font-size: 14px;
+}
+
+.btn-hero-search{
+  border: none;
+  border-radius: 40px;
+  padding: 8px 18px;
+  font-weight: 600;
+  font-size: 14px;
+  background: var(--button-primary-bg);
+  color: white;
+  transition: var(--transition-speed);
+}
+
+.btn-hero-search:hover{
+  background: var(--button-primary-hover);
+}
+
+.section-title{
+  font-weight: 700;
+  color: var(--brand-primary);
+  margin-bottom: 40px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.section-title::after{
+  content:"";
+  width: 60px;
+  height: 4px;
+  background: var(--accent-orange);
+  position: absolute;
+  left:0;
+  bottom:0;
+}
+
+/*PROFESSIONI*/
+
+.card-prof{
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition-speed);
+  height: 100%;
+  box-shadow: var(--box-shadow-soft);
+}
+
+.card-prof:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.card-prof i{
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.card-prof h5{
+  font-weight: 600;
+  color: var(--brand-primary);
+}
+
+/*SERVIZI PIU' RICHIESTI*/
+
+.card{
+  border-radius: var(--border-radius) !important;
+  overflow: hidden;
+  transition: var(--transition-speed);
+}
+
+.card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px rgba(0,0,0,0.15);
+}
+
+.card img{
+  height: 200px;
+  object-fit: cover;
+}
+
+.btn-primary{
+  background: var(--button-primary-bg);
+  border: none;
+}
+
+.btn-primary:hover{
+  background: var(--button-primary-hover);
+}
+
+/*COME FUNZIONA*/
+.come-funziona{
+  background: var(--section-bg-light);
+  border-radius: var(--border-radius);
+}
+
+.come-card{
+  background: white;
+  padding: 30px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow-soft);
+  transition: var(--transition-speed);
+}
+
+.come-card:hover{
+  transform: translateY(-6px);
+}
+
+.come-icona{
+  width: 50px;
+  height: 50px;
+  background: var(--accent-orange);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin: auto;
+  margin-bottom: 15px;
+}
+
+/*RECENSIONI*/
+
+.recensioni-section{
+  background: var(--gray-100);
+}
+
+.review-card{
+  background: white;
+  padding: 25px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow-soft);
+  transition: var(--transition-speed);
+}
+
+.review-card:hover{
+  transform: translateY(-5px);
+}
+
+.review-user{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-weight: 600;
+  color: var(--brand-primary);
+}
+
+
+/*BADGE*/
+
+.badge-tasker{
+  background: var(--accent-orange);
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 12px;
+  margin-left: 8px;
+}
